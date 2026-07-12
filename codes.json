@@ -1,1 +1,5 @@
-{}
+{
+  "TESTING1": 1000,
+  "POTION1": "potion:Gold Potion",
+  "CAR": "Stormline GT-R"
+}
